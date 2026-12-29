@@ -1,0 +1,28 @@
+## .NET / Visual Studio
+
+# Build outputs
+bin/
+obj/
+
+# Visual Studio local files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Rider
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp docs
+docs/*.tmp.md

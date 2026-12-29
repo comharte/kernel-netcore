@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="docs/Comharte.Kernel.md" />
+    <File Path="docs/Comharte.Kernel.Events.md" />
+    <File Path="docs/Comharte.Kernel.Components.md" />
+    <File Path="docs/Comharte.Kernel.Components.Logger.md" />
+    <File Path="docs/Comharte.Kernel.Components.Repository.md" />
+    <File Path="docs/Comharte.Kernel.Components.Features.md" />
+    <File Path="docs/Comharte.Kernel.Components.Http.Clients.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Comharte.Kernel.Components/Comharte.Kernel.Components.csproj" />
+    <Project Path="src/Comharte.Kernel/Comharte.Kernel.csproj" />
+    <Project Path="src/Comharte.Kernel.Models/Comharte.Kernel.Models.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Comharte.Kernel.Components.Tests.Unit/Comharte.Kernel.Components.Tests.Unit.csproj" />
+    <Project Path="tests/Comharte.Kernel.Tests.Unit/Comharte.Kernel.Tests.Unit.csproj" />
+  </Folder>
+</Solution>

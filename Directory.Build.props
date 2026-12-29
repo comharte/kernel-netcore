@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <NoWarn>$(NoWarn);IDE0290</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <PackageDescription>Comharte Kernel — .NET 10 service framework. Free for non-production use. Production use requires a commercial license from Comharte.</PackageDescription>
+    <Copyright>Copyright (c) 2025-2026 Comharte</Copyright>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)LICENSE" Pack="true" PackagePath="" />
+  </ItemGroup>
+</Project>
